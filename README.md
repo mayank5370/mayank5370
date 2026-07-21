@@ -1,59 +1,27 @@
-<div align="center"> <!-- ================= HEADER BANNER ================= --> <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1a2e,50:16213e,100:0f3460&height=250&section=header&text=Mayank%20Singh&fontSize=60&fontColor=00D9FF&fontAlignY=38&desc=Full%20Stack%20Developer%20•%20Cloud%20%26%20AI%20Enthusiast&descAlignY=55&descSize=20&descColor=E0E0E0&animation=fadeIn" width="100%"/> <!-- ================= TYPING ANIMATION ================= --> <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=2800&pause=900&color=00D9FF&center=true&vCenter=true&width=700&height=50&lines=Building+scalable+web+%26+cloud+systems;Turning+ideas+into+production-grade+products;Always+shipping%2C+always+learning" alt="Typing SVG"/> <br/> <img src="https://img.shields.io/badge/Open_to-SDE_%7C_Full_Stack_%7C_Backend-00D9FF?style=for-the-badge&labelColor=1a1a2e"/> </div> <br/> <!-- ================= ABOUT ================= -->
-🚀 About Me
-<table> <tr> <td width="60%" valign="top">
+# 💫 About Me:
+👋 Hi, I'm Mayank Singh<br><br>I'm a Full Stack Developer passionate about building scalable web applications, cloud-native solutions, and AI-powered products.<br><br>💻 Experienced in React, Next.js, TypeScript, Node.js, MongoDB, AWS, Docker, Terraform, and CI/CD, with a strong foundation in software engineering, system design, and problem-solving.<br><br>🚀 I've built real-time AI voice systems, full-stack SaaS applications, cloud-native solutions, and modern web platforms, focusing on scalability, performance, and exceptional user experiences.<br><br>🌱 Currently learning Distributed Systems, Advanced System Design, Cloud Architecture, and AI-driven development to build highly reliable and scalable software.<br><br>⚡ I enjoy solving Data Structures & Algorithms problems, exploring emerging technologies, contributing to meaningful projects, and transforming innovative ideas into impactful products.<br><br>🎯 Open to Software Development Engineer (SDE), Full Stack Developer, and Backend Developer opportunities.<br>
 
-I'm a Full Stack Developer who builds scalable web applications, cloud-native systems, and AI-powered products end to end — from architecture to deployment.
 
-💻 Core stack: React, Next.js, TypeScript, Node.js, MongoDB
-☁️ Cloud & infra: AWS, Docker, Terraform, CI/CD
-🧠 Currently deepening: Distributed Systems, System Design, Cloud Architecture, AI-driven development
-⚡ I've shipped real-time AI voice systems, full-stack SaaS products, and modern cloud-native platforms
-🎯 Actively exploring SDE / Full Stack / Backend roles
-</td> <td width="40%" valign="top" align="center">
-class Developer:
-    def __init__(self):
-        self.name = "Mayank Singh"
-        self.role = "Full Stack Dev"
-        self.stack = [
-            "React", "Node.js",
-            "TypeScript", "AWS"
-        ]
-        self.focus = "Scalable Systems"
+## 🌐 Socials:
+[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/mayank.singh5370) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/maynk-singh5370) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:mayanksinghrai5370@gmail.com) 
 
-    def currently_learning(self):
-        return "Distributed Systems"
-</td> </tr> </table> <!-- ================= CONNECT ================= -->
-🌐 Connect With Me
-<div align="center">
+# 💻 Tech Stack:
+![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![Rails](https://img.shields.io/badge/rails-%23CC0000.svg?style=for-the-badge&logo=ruby-on-rails&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![EJS](https://img.shields.io/badge/ejs-%23B4CA65.svg?style=for-the-badge&logo=ejs&logoColor=black) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![Nodemon](https://img.shields.io/badge/NODEMON-%23323330.svg?style=for-the-badge&logo=nodemon&logoColor=%BBDEAD) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white) ![React Hook Form](https://img.shields.io/badge/React%20Hook%20Form-%23EC5990.svg?style=for-the-badge&logo=reacthookform&logoColor=white) ![SASS](https://img.shields.io/badge/SASS-hotpink.svg?style=for-the-badge&logo=SASS&logoColor=white) ![Socket.io](https://img.shields.io/badge/Socket.io-black?style=for-the-badge&logo=socket.io&badgeColor=010101) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-3982CE?style=for-the-badge&logo=Prisma&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Portfolio](https://img.shields.io/badge/Portfolio-%23000000.svg?style=for-the-badge&logo=firefox&logoColor=#FF7139)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=mayank5370&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
+![](https://streak-stats.demolab.com/?user=mayank5370&theme=dark&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=mayank5370&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 
-<a href="https://linkedin.com/in/maynk-singh5370" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a> <a href="https://instagram.com/mayank.singh5370" target="_blank"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/></a> <a href="mailto:mayanksinghrai5370@gmail.com" target="_blank"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+## 🏆 GitHub Trophies
+![](https://github-profile-trophy.vercel.app/?username=mayank5370&theme=radical&no-frame=false&no-bg=false&margin-w=4)
 
-</div> <img src="https://capsule-render.vercel.app/api?type=rect&color=0:1a1a2e,100:0f3460&height=3&section=header" width="100%"/> <!-- ================= TECH STACK ================= -->
-🛠️ Tech Stack
-<div align="center">
+### ✍️ Random Dev Quote
+![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
-Languages & Frontend <br/> <img src="https://skillicons.dev/icons?i=cpp,js,ts,react,nextjs,tailwind,sass&theme=dark" />
+### 🔝 Top Contributed Repo
+![](https://github-contributor-stats.vercel.app/api?username=mayank5370&limit=5&theme=dark&combine_all_yearly_contributions=true)
 
-<br/><br/>
+---
+[![](https://komarev.com/ghpvc/?username=mayank5370&icon=0&color=0)](https://visitcount.itsvg.in)
 
-Backend & APIs <br/> <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,rails,prisma,postman&theme=dark" />
-
-<br/><br/>
-
-Cloud, DevOps & Tools <br/> <img src="https://skillicons.dev/icons?i=aws,docker,terraform,nginx,npm,git&theme=dark" />
-
-</div> <img src="https://capsule-render.vercel.app/api?type=rect&color=0:1a1a2e,100:0f3460&height=3&section=header" width="100%"/> <!-- ================= GITHUB STATS ================= -->
-📊 GitHub Analytics
-<div align="center"> <table> <tr> <td width="50%"> <img src="https://github-readme-stats.shion.dev/api?username=mayank5370&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&rank_icon=github" width="100%"/> </td> <td width="50%"> <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=mayank5370&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&layout=compact" width="100%"/> </td> </tr> </table> <img src="https://streak-stats.demolab.com/?user=mayank5370&theme=tokyonight&hide_border=true" width="65%"/> <img src="https://github-readme-activity-graph.vercel.app/graph?username=mayank5370&theme=tokyo-night&hide_border=true" width="90%"/> </div> <!-- ================= TROPHIES ================= -->
-🏆 GitHub Trophies
-<div align="center"> <img src="https://github-profile-trophy.vercel.app/?username=mayank5370&theme=tokyonight&no-frame=true&no-bg=false&margin-w=8&column=7"/> </div> <!-- ================= SNAKE ================= -->
-🐍 Contribution Graph
-<div align="center"> <img src="https://raw.githubusercontent.com/mayank5370/mayank5370/output/github-contribution-grid-snake-dark.svg" width="100%"/> </div>
-
-⚙️ Requires a one-time GitHub Action — setup steps are at the bottom of this file.
-
-<!-- ================= QUOTE + TOP REPO ================= --> <div align="center">
-✍️ Dev Quote
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight"/>
-🔝 Top Contributed Repo
-<img src="https://github-contributor-stats.vercel.app/api?username=mayank5370&limit=5&theme=tokyonight&combine_all_yearly_contributions=true"/> </div> <!-- ================= VISITOR COUNT ================= --> <div align="center"> <img src="https://komarev.com/ghpvc/?username=mayank5370&icon=github&color=00D9FF&style=for-the-badge&label=Profile+Views"/> </div> <!-- ================= FOOTER ================= --> <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f3460,50:16213e,100:1a1a2e&height=150&section=footer" width="100%"/> <div align="center"><i>Crafted with GPRM (https://gprm.itsvg.in)</i></div>
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
